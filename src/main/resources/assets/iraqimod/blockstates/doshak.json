@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "iraqimod:block/doshak",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "iraqimod:block/doshak",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "iraqimod:block/doshak",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "iraqimod:block/doshak",
+   "y": 270
+  }
+ }
+}

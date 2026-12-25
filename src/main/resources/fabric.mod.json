@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "iraqimod",
+  "version": "1.0.0",
+  "name": "Iraqi Mod",
+  "description": "أثاث وأكلات عراقية",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.iraqimod.IraqiMod"],
+    "client": ["com.iraqimod.IraqiModClient"]
+  },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}

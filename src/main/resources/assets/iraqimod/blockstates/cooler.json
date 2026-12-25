@@ -1,0 +1,36 @@
+{
+ "variants": {
+  "facing=north,on=false": {
+   "model": "iraqimod:block/cooler",
+   "y": 0
+  },
+  "facing=north,on=true": {
+   "model": "iraqimod:block/cooler_on",
+   "y": 0
+  },
+  "facing=east,on=false": {
+   "model": "iraqimod:block/cooler",
+   "y": 90
+  },
+  "facing=east,on=true": {
+   "model": "iraqimod:block/cooler_on",
+   "y": 90
+  },
+  "facing=south,on=false": {
+   "model": "iraqimod:block/cooler",
+   "y": 180
+  },
+  "facing=south,on=true": {
+   "model": "iraqimod:block/cooler_on",
+   "y": 180
+  },
+  "facing=west,on=false": {
+   "model": "iraqimod:block/cooler",
+   "y": 270
+  },
+  "facing=west,on=true": {
+   "model": "iraqimod:block/cooler_on",
+   "y": 270
+  }
+ }
+}

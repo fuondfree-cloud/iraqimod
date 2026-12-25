@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "iraqimod:block/roof_bed",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "iraqimod:block/roof_bed",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "iraqimod:block/roof_bed",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "iraqimod:block/roof_bed",
+   "y": 270
+  }
+ }
+}
