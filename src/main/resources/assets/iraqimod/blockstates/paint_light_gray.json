@@ -1,0 +1,57 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "north": "true"
+   },
+   "apply": {
+    "model": "iraqimod:block/paint_light_gray"
+   }
+  },
+  {
+   "when": {
+    "east": "true"
+   },
+   "apply": {
+    "model": "iraqimod:block/paint_light_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "south": "true"
+   },
+   "apply": {
+    "model": "iraqimod:block/paint_light_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "west": "true"
+   },
+   "apply": {
+    "model": "iraqimod:block/paint_light_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "up": "true"
+   },
+   "apply": {
+    "model": "iraqimod:block/paint_light_gray",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "down": "true"
+   },
+   "apply": {
+    "model": "iraqimod:block/paint_light_gray",
+    "x": 90
+   }
+  }
+ ]
+}

@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.entity.BlockEntityType;
+import net.minecraft.block.piston.PistonBehavior;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.SpawnGroup;
 import net.minecraft.item.BlockItem;
@@ -15,10 +16,13 @@ import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.text.Text;
+import net.minecraft.util.DyeColor;
 import net.minecraft.util.Identifier;
 
 import java.util.ArrayList;
+import java.util.EnumMap;
 import java.util.List;
+import java.util.Map;
 
 public class IraqiMod implements ModInitializer {
     public static final String ID = "iraqimod";
@@ -82,6 +86,26 @@ public class IraqiMod implements ModInitializer {
             new SnackItem(new Item.Settings().maxDamage(3), false, 4, 2f));
     public static final Item CAKE = item("cake_box",
             new ClosedSnackItem(new Item.Settings(), CAKE_OPEN, SoundEvents.BLOCK_CHEST_OPEN));
+
+    // البناء والصبغ
+    public static final Block YELLOW_BRICK = block("yellow_brick",
+            new Block(AbstractBlock.Settings.create().strength(2f, 6f).requiresTool()));
+    public static final Item ROLLER = item("paint_roller",
+            new PaintRollerItem(new Item.Settings().maxCount(1), null));
+    public static final Map<DyeColor, Item> ROLLERS = new EnumMap<>(DyeColor.class);
+    public static final Map<DyeColor, PaintBlock> PAINTS = new EnumMap<>(DyeColor.class);
+
+    static {
+        for (DyeColor color : DyeColor.values()) {
+            String name = color.getName();
+            block("paint_bucket_" + name, new PaintBucketBlock(wood(), color));
+            ROLLERS.put(color, item("paint_roller_" + name,
+                    new PaintRollerItem(new Item.Settings().maxCount(1), color)));
+            PAINTS.put(color, Registry.register(Registries.BLOCK, id("paint_" + name), new PaintBlock(
+                    AbstractBlock.Settings.create().noCollision().breakInstantly().replaceable().dropsNothing()
+                            .pistonBehavior(PistonBehavior.DESTROY))));
+        }
+    }
 
     public static BlockEntityType<StorageBlockEntity> STORAGE_BE;
     public static BlockEntityType<CookerBlockEntity> COOKER_BE;

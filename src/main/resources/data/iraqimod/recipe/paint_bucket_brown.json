@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  {
+   "item": "minecraft:bucket"
+  },
+  {
+   "item": "minecraft:brown_dye"
+  }
+ ],
+ "result": {
+  "id": "iraqimod:paint_bucket_brown",
+  "count": 1
+ }
+}

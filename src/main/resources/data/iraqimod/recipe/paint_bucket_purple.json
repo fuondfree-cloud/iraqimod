@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  {
+   "item": "minecraft:bucket"
+  },
+  {
+   "item": "minecraft:purple_dye"
+  }
+ ],
+ "result": {
+  "id": "iraqimod:paint_bucket_purple",
+  "count": 1
+ }
+}

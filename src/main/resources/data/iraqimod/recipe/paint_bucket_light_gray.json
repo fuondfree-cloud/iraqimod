@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  {
+   "item": "minecraft:bucket"
+  },
+  {
+   "item": "minecraft:light_gray_dye"
+  }
+ ],
+ "result": {
+  "id": "iraqimod:paint_bucket_light_gray",
+  "count": 1
+ }
+}

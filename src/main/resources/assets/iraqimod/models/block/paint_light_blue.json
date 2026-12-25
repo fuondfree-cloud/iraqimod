@@ -1,0 +1,29 @@
+{
+ "ambientocclusion": false,
+ "textures": {
+  "paint": "iraqimod:block/paint_light_blue",
+  "particle": "iraqimod:block/paint_light_blue"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0.05
+   ],
+   "to": [
+    16,
+    16,
+    0.05
+   ],
+   "faces": {
+    "north": {
+     "texture": "#paint"
+    },
+    "south": {
+     "texture": "#paint"
+    }
+   }
+  }
+ ]
+}
